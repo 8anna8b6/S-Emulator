@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+
+<HBox fx:id="dashboardHeader" alignment="CENTER_LEFT" maxHeight="Infinity" maxWidth="Infinity" minHeight="-Infinity" prefHeight="40.0" prefWidth="1000.0" spacing="8" styleClass="surface" xmlns:fx="http://javafx.com/fxml/1" fx:controller="client.components.dashboard.dashboardHeader.DashboardHeaderController">
+   <children>
+      <MenuBar maxHeight="26.0" maxWidth="Infinity" minHeight="40.0" minWidth="-Infinity" prefHeight="26.0" prefWidth="150.0" useSystemMenuBar="true">
+         <menus>
+            <Menu mnemonicParsing="false" text="File">
+               <items>
+                  <MenuItem fx:id="menuItemLoad" mnemonicParsing="false" text="Load" />
+               </items>
+            </Menu>
+            <Menu mnemonicParsing="false" text="Settings">
+               <items>
+                  <Menu mnemonicParsing="false" text="Theme...">
+                     <items>
+                        <MenuItem fx:id="menuItemThemeLight" mnemonicParsing="false" text="Light" />
+                        <MenuItem fx:id="menuItemThemeDark" mnemonicParsing="false" text="Dark" />
+                     </items>
+                  </Menu>
+               </items>
+            </Menu>
+         </menus>
+         <padding>
+            <Insets left="3.0" top="8.0" />
+         </padding>
+      </MenuBar>
+      <ProgressBar fx:id="progressBar" maxWidth="-Infinity" minWidth="-Infinity" prefWidth="200.0" progress="0.0">
+         <HBox.margin>
+            <Insets left="150.0" />
+         </HBox.margin>
+      </ProgressBar>
+      <ImageView fitHeight="25.0" fitWidth="25.0" layoutX="295.0" layoutY="17.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../resources/images/user.png" />
+         </image>
+         <HBox.margin>
+            <Insets left="60.0" />
+         </HBox.margin>
+      </ImageView>
+      <Label fx:id="usernameLabel" maxWidth="-Infinity" minWidth="-Infinity" prefWidth="80.0" text="Username" />
+      <ImageView fitHeight="25.0" fitWidth="25.0" layoutX="476.0" layoutY="17.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../resources/images/credits.png" />
+         </image>
+         <HBox.margin>
+            <Insets left="20.0" />
+         </HBox.margin>
+      </ImageView>
+      <Label maxWidth="-Infinity" minWidth="-Infinity" prefHeight="18.0" prefWidth="40.0" text="Credits:" />
+      <Label fx:id="creditsLabel" maxWidth="-Infinity" minWidth="-Infinity" prefHeight="18.0" prefWidth="40.0" text="----" />
+      <TextField fx:id="creditsTextField" prefHeight="26.0" prefWidth="60.0" />
+      <Button fx:id="loadCreditsButton" maxWidth="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefWidth="90.0" text="Load Credits">
+         <HBox.margin>
+            <Insets right="10.0" />
+         </HBox.margin>
+      </Button>
+   </children>
+</HBox>
